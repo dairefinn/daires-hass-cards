@@ -6,12 +6,13 @@ A collection of custom Lovelace cards for Home Assistant with a consistent visua
 
 | Card | Description |
 |---|---|
-| [Doorbell card](doorbell-card/) | Camera feed + doorbell and motion sensor status |
-| [Light card](light-card/) | Single light or multi-light list with brightness |
-| [Line graph card](line-graph-card/) | Historical line graph from entity history |
-| [Presence card](presence-card/) | Person/device tracker with avatars |
-| [Radial card](radial-card/) | Circular progress ring for numeric sensors |
-| [Speaker card](speaker-card/) | Media player with playback controls |
+| [Doorbell card](https://github.com/dairefinn/daires-hass-cards.doorbell-card) | Camera feed + doorbell and motion sensor status |
+| [Light card](https://github.com/dairefinn/daires-hass-cards.light-card) | Single light or multi-light list with brightness |
+| [Line graph card](https://github.com/dairefinn/daires-hass-cards.line-graph-card) | Historical line graph from entity history |
+| [Presence card](https://github.com/dairefinn/daires-hass-cards.presence-card) | Person/device tracker with avatars |
+| [Radial card](https://github.com/dairefinn/daires-hass-cards.radial-card) | Circular progress ring for numeric sensors |
+| [Speaker card](https://github.com/dairefinn/daires-hass-cards.speaker-card) | Media player with playback controls |
+| [Waste card](https://github.com/dairefinn/daires-hass-cards.waste-card) | Waste collection schedule and next collection day |
 
 ## Installation
 
