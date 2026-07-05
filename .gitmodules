@@ -1,21 +1,28 @@
 [submodule "light-card"]
 	path = light-card
 	url = https://github.com/dairefinn/daires-hass-cards.light-card
+	branch = main
 [submodule "speaker-card"]
 	path = speaker-card
 	url = https://github.com/dairefinn/daires-hass-cards.speaker-card
+	branch = main
 [submodule "waste-card"]
 	path = waste-card
 	url = https://github.com/dairefinn/daires-hass-cards.waste-card
+	branch = main
 [submodule "presence-card"]
 	path = presence-card
 	url = https://github.com/dairefinn/daires-hass-cards.presence-card
+	branch = main
 [submodule "doorbell-card"]
 	path = doorbell-card
 	url = https://github.com/dairefinn/daires-hass-cards.doorbell-card
+	branch = main
 [submodule "line-graph-card"]
 	path = line-graph-card
 	url = https://github.com/dairefinn/daires-hass-cards.line-graph-card
+	branch = main
 [submodule "radial-card"]
 	path = radial-card
 	url = https://github.com/dairefinn/daires-hass-cards.radial-card
+	branch = main
