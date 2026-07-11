@@ -29,3 +29,4 @@
 [submodule "stacked-bar-card"]
 	path = stacked-bar-card
 	url = https://github.com/dairefinn/daires-hass-cards.stacked-bar-card
+	branch = main
