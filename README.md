@@ -12,6 +12,7 @@ A collection of custom Lovelace cards for Home Assistant with a consistent visua
 | [Presence card](https://github.com/dairefinn/daires-hass-cards.presence-card) | Person/device tracker with avatars |
 | [Radial card](https://github.com/dairefinn/daires-hass-cards.radial-card) | Circular progress ring for numeric sensors |
 | [Speaker card](https://github.com/dairefinn/daires-hass-cards.speaker-card) | Media player with playback controls |
+| [Stacked bar card](https://github.com/dairefinn/daires-hass-cards.stacked-bar-card) | Time-series stacked bar chart for multiple entities |
 | [Waste card](https://github.com/dairefinn/daires-hass-cards.waste-card) | Waste collection schedule and next collection day |
 
 ## Installation
